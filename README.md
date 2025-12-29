@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Arpit Singh (Arpit2744)
+# Hi there! 👋 I'm Arpit Singh
 
 A B.Tech student exploring the world of **AI and Machine Learning**, one algorithm at a time. Learning by building. 🧠
 
@@ -19,22 +19,6 @@ A B.Tech student exploring the world of **AI and Machine Learning**, one algorit
 - Model Training & Evaluation
 - Exploratory Data Analysis
 - Data Visualization
-
----
-
-## 🏆 Featured Projects
-
-- [**ExoPlanet Classifier**](https://github.com/Arpit2744/ExoPlanet_Classifier)  
-  Uses a highly optimized LightGBM model to automatically vet potential planets, distinguishing between Confirmed, Candidate, and False Positive dispositions. Features 27 custom-engineered features, advanced preprocessing to handle multiple data sources, and a user-friendly Streamlit web application.  
-  <sub>Languages: Jupyter Notebook (99.5%), Python (0.5%)</sub>
-
-- [**ML Algorithm Implementation**](https://github.com/Arpit2744/ML-Algorithm-Implementation)  
-  Building a better intuition for machine learning by implementing the algorithms myself from scratch.  
-  <sub>Languages: Jupyter Notebook (100%)</sub>
-
-- [**Predicting Road Accident Risk**](https://github.com/Arpit2744/Predicting-Road-Accident-Risk)  
-  Developing a model for the Kaggle Playground Series (S5E10) to predict road accident risk. 🚗 Exploring feature engineering and ensembling with XGBoost/LightGBM.  
-  <sub>Languages: Jupyter Notebook (100%)</sub>
 
 ---
 
